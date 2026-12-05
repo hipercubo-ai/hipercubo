@@ -48,10 +48,10 @@ becomes looking up rows, summing and normalizing.
 
 ## Applications
 
-- [hipercubo_lingua](https://github.com/patrick-mns/hipercubo_lingua):
+- [hipercubo_lingua](https://github.com/hipercubo-ai/hipercubo_lingua):
   language detection. An 8D hypercube, one face per language: 96.0% on
   20-character snippets across 16 languages, in a one-file JavaScript library.
-- [hipercubo_codigo](https://github.com/patrick-mns/hipercubo_codigo):
+- [hipercubo_codigo](https://github.com/hipercubo-ai/hipercubo_codigo):
   programming-language detection. Same neuron, one face per language: 98.6% on
   whole files and 91.3% on 100-character snippets across 16 languages, in a
   one-file JavaScript library.
