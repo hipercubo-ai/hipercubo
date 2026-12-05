@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+<title>Hipercubo in n dimensions</title><defs><marker id="ai" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f1e1d"/></marker></defs>
+<rect width="1200" height="560" fill="#faf9f5"/>
+<text x="48" y="64" font-size="28" font-weight="600" fill="#1f1e1d">More dimensions, more exits</text>
+<text x="48" y="92" font-size="15" fill="#8a8880">The grid becomes a hypercube. Each cell talks to 2d neighbours, and energy leaves through 2d faces.</text>
+<polygon points="122.0,167.0 298.0,167.0 298.0,343.0 122.0,343.0" fill="#fff" fill-opacity="1" stroke="#cfcdc4" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="295" y="167" width="6" height="176" fill="#D85A30"/>
+<line x1="218.0" y1="255.0" x2="250.0" y2="255.0" stroke="#1f1e1d" stroke-width="1.6" marker-end="url(#ai)"/>
+<line x1="210.0" y1="263.0" x2="210.0" y2="295.0" stroke="#1f1e1d" stroke-width="1.6" marker-end="url(#ai)"/>
+<line x1="202.0" y1="255.0" x2="170.0" y2="255.0" stroke="#1f1e1d" stroke-width="1.6" marker-end="url(#ai)"/>
+<line x1="210.0" y1="247.0" x2="210.0" y2="215.0" stroke="#1f1e1d" stroke-width="1.6" marker-end="url(#ai)"/>
+<circle cx="210" cy="255" r="6" fill="#D85A30"/>
+<text x="210" y="420" font-size="22" font-weight="600" fill="#1f1e1d" text-anchor="middle">2D</text>
+<text x="210" y="446" font-size="14" fill="#8a8880" text-anchor="middle">4 neighbours · 4 exits</text>
+<polygon points="600.0,183.0 680.0,229.0 600.0,275.0 520.0,229.0" fill="#fff" fill-opacity="1" stroke="#cfcdc4" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="520.0,321.0 600.0,367.0 600.0,275.0 520.0,229.0" fill="#fff" fill-opacity="1" stroke="#cfcdc4" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="680.0,321.0 680.0,229.0 600.0,275.0 600.0,367.0" fill="#D85A30" fill-opacity="0.22" stroke="#D85A30" stroke-width="1.5" stroke-linejoin="round"/>
+<line x1="606.9" y1="279.0" x2="634.6" y2="295.0" stroke="#1f1e1d" stroke-width="1.6" marker-end="url(#ai)"/>
+<line x1="600.0" y1="283.0" x2="600.0" y2="315.0" stroke="#1f1e1d" stroke-width="1.6" marker-end="url(#ai)"/>
+<line x1="593.1" y1="279.0" x2="565.4" y2="295.0" stroke="#1f1e1d" stroke-width="1.6" marker-end="url(#ai)"/>
+<line x1="593.1" y1="271.0" x2="565.4" y2="255.0" stroke="#1f1e1d" stroke-width="1.6" marker-end="url(#ai)"/>
+<line x1="600.0" y1="267.0" x2="600.0" y2="235.0" stroke="#1f1e1d" stroke-width="1.6" marker-end="url(#ai)"/>
+<line x1="606.9" y1="271.0" x2="634.6" y2="255.0" stroke="#1f1e1d" stroke-width="1.6" marker-end="url(#ai)"/>
+<circle cx="600.0" cy="275.0" r="6" fill="#D85A30"/>
+<text x="600" y="420" font-size="22" font-weight="600" fill="#1f1e1d" text-anchor="middle">3D</text>
+<text x="600" y="446" font-size="14" fill="#8a8880" text-anchor="middle">6 neighbours · 6 exits</text>
+<line x1="990.0" y1="275.0" x2="899.5" y2="327.0" stroke="#cfcdc4" stroke-width="1.5"/>
+<line x1="990.0" y1="275.0" x2="990.0" y2="171.0" stroke="#cfcdc4" stroke-width="1.5"/>
+<line x1="990.0" y1="275.0" x2="1080.5" y2="327.0" stroke="#cfcdc4" stroke-width="1.5"/>
+<line x1="899.5" y1="327.0" x2="899.5" y2="223.0" stroke="#cfcdc4" stroke-width="1.5"/>
+<line x1="899.5" y1="327.0" x2="990.0" y2="379.0" stroke="#cfcdc4" stroke-width="1.5"/>
+<line x1="990.0" y1="171.0" x2="899.5" y2="223.0" stroke="#cfcdc4" stroke-width="1.5"/>
+<line x1="990.0" y1="171.0" x2="1080.5" y2="223.0" stroke="#cfcdc4" stroke-width="1.5"/>
+<line x1="899.5" y1="223.0" x2="990.0" y2="275.0" stroke="#cfcdc4" stroke-width="1.5"/>
+<line x1="1080.5" y1="327.0" x2="990.0" y2="379.0" stroke="#cfcdc4" stroke-width="1.5"/>
+<line x1="1080.5" y1="327.0" x2="1080.5" y2="223.0" stroke="#cfcdc4" stroke-width="1.5"/>
+<line x1="990.0" y1="379.0" x2="990.0" y2="275.0" stroke="#cfcdc4" stroke-width="1.5"/>
+<line x1="1080.5" y1="223.0" x2="990.0" y2="275.0" stroke="#cfcdc4" stroke-width="1.5"/>
+<line x1="990.0" y1="275.0" x2="990.0" y2="275.0" stroke="#cfcdc4" stroke-width="1.2"/>
+<line x1="899.5" y1="327.0" x2="952.0" y2="296.8" stroke="#cfcdc4" stroke-width="1.2"/>
+<line x1="990.0" y1="171.0" x2="990.0" y2="231.3" stroke="#cfcdc4" stroke-width="1.2"/>
+<line x1="899.5" y1="223.0" x2="952.0" y2="253.2" stroke="#cfcdc4" stroke-width="1.2"/>
+<line x1="1080.5" y1="327.0" x2="1028.0" y2="296.8" stroke="#cfcdc4" stroke-width="1.2"/>
+<line x1="990.0" y1="379.0" x2="990.0" y2="318.7" stroke="#cfcdc4" stroke-width="1.2"/>
+<line x1="1080.5" y1="223.0" x2="1028.0" y2="253.2" stroke="#cfcdc4" stroke-width="1.2"/>
+<line x1="990.0" y1="275.0" x2="990.0" y2="275.0" stroke="#cfcdc4" stroke-width="1.2"/>
+<polygon points="990.0,231.3 1028.0,253.2 990.0,275.0 952.0,253.2" fill="#D85A30" fill-opacity="0.12" stroke="#D85A30" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="952.0,296.8 990.0,318.7 990.0,275.0 952.0,253.2" fill="#D85A30" fill-opacity="0.12" stroke="#D85A30" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="1028.0,296.8 1028.0,253.2 990.0,275.0 990.0,318.7" fill="#D85A30" fill-opacity="0.12" stroke="#D85A30" stroke-width="1.2" stroke-linejoin="round"/>
+<line x1="990.0" y1="275.0" x2="952.0" y2="296.8" stroke="#D85A30" stroke-width="1.4"/>
+<line x1="990.0" y1="275.0" x2="990.0" y2="231.3" stroke="#D85A30" stroke-width="1.4"/>
+<line x1="990.0" y1="275.0" x2="1028.0" y2="296.8" stroke="#D85A30" stroke-width="1.4"/>
+<line x1="952.0" y1="296.8" x2="952.0" y2="253.2" stroke="#D85A30" stroke-width="1.4"/>
+<line x1="952.0" y1="296.8" x2="990.0" y2="318.7" stroke="#D85A30" stroke-width="1.4"/>
+<line x1="990.0" y1="231.3" x2="952.0" y2="253.2" stroke="#D85A30" stroke-width="1.4"/>
+<line x1="990.0" y1="231.3" x2="1028.0" y2="253.2" stroke="#D85A30" stroke-width="1.4"/>
+<line x1="952.0" y1="253.2" x2="990.0" y2="275.0" stroke="#D85A30" stroke-width="1.4"/>
+<line x1="1028.0" y1="296.8" x2="990.0" y2="318.7" stroke="#D85A30" stroke-width="1.4"/>
+<line x1="1028.0" y1="296.8" x2="1028.0" y2="253.2" stroke="#D85A30" stroke-width="1.4"/>
+<line x1="990.0" y1="318.7" x2="990.0" y2="275.0" stroke="#D85A30" stroke-width="1.4"/>
+<line x1="1028.0" y1="253.2" x2="990.0" y2="275.0" stroke="#D85A30" stroke-width="1.4"/>
+<line x1="997.4" y1="278.1" x2="1023.3" y2="288.8" stroke="#1f1e1d" stroke-width="1.6" marker-end="url(#ai)"/>
+<line x1="993.1" y1="282.4" x2="1003.8" y2="308.3" stroke="#1f1e1d" stroke-width="1.6" marker-end="url(#ai)"/>
+<line x1="986.9" y1="282.4" x2="976.2" y2="308.3" stroke="#1f1e1d" stroke-width="1.6" marker-end="url(#ai)"/>
+<line x1="982.6" y1="278.1" x2="956.7" y2="288.8" stroke="#1f1e1d" stroke-width="1.6" marker-end="url(#ai)"/>
+<line x1="982.6" y1="271.9" x2="956.7" y2="261.2" stroke="#1f1e1d" stroke-width="1.6" marker-end="url(#ai)"/>
+<line x1="986.9" y1="267.6" x2="976.2" y2="241.7" stroke="#1f1e1d" stroke-width="1.6" marker-end="url(#ai)"/>
+<line x1="993.1" y1="267.6" x2="1003.8" y2="241.7" stroke="#1f1e1d" stroke-width="1.6" marker-end="url(#ai)"/>
+<line x1="997.4" y1="271.9" x2="1023.3" y2="261.2" stroke="#1f1e1d" stroke-width="1.6" marker-end="url(#ai)"/>
+<circle cx="990" cy="275" r="6" fill="#D85A30"/>
+<text x="990" y="420" font-size="22" font-weight="600" fill="#1f1e1d" text-anchor="middle">4D</text>
+<text x="990" y="446" font-size="14" fill="#8a8880" text-anchor="middle">8 neighbours · 8 exits, each one a cube</text>
+<line x1="48" y1="486" x2="1152" y2="486" stroke="#e4e2da"/>
+<text x="48" y="522" font-size="14" fill="#1f1e1d" font-weight="600">languages</text>
+<text x="150" y="522" font-size="14" fill="#8a8880">8D · 2⁸ = 256 cells · 16 faces = 16 languages</text>
+<text x="1152" y="522" font-size="14" fill="#8a8880" text-anchor="end" font-family="ui-monospace, Menlo, monospace">cell: softmax(2d logits)</text>
+</svg>
