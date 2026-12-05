@@ -2,7 +2,8 @@
 
 > **Preview.** An early version of the idea: the code, the numbers and the API may still change.
 
-A neuron in which the class is the face the energy drains through.
+A neuron in which the class is the face the energy drains through. See it working at
+[hipercubo-ai.github.io](https://hipercubo-ai.github.io/).
 
 ![The neuron](docs/1-neuron.svg)
 
